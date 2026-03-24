@@ -45,6 +45,26 @@ display:inline-block;
 width:200px;
 }
 
+.card:hover{
+background:#22c55e;
+color:black;
+transform:scale(1.05);
+transition:0.3s;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+.logo{
+color:#22c55e;
+}
+
 footer{
 text-align:center;
 padding:20px;
